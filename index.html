@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grand Palace 口福阁 · Old-School Cantonese in Chicago Chinatown</title>
+<meta name="description" content="Grand Palace (口福阁) — family-run, old-school Cantonese & Hong Kong home cooking at 225 W 26th St, Chicago Chinatown. Five-spice duck, steamed fish, egg custard. Rated 4.5 on Google. Free parking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Grand Palace",
+  "alternateName": "口福阁",
+  "servesCuisine": ["Cantonese", "Hong Kong", "Chinese", "Seafood"],
+  "telephone": "+1-312-225-3888",
+  "priceRange": "$$",
+  "address": {"@type": "PostalAddress", "streetAddress": "225 W 26th St", "addressLocality": "Chicago", "addressRegion": "IL", "postalCode": "60616", "addressCountry": "US"},
+  "geo": {"@type": "GeoCoordinates", "latitude": 41.8453196, "longitude": -87.6326908},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Sunday"], "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:00", "closes": "22:00"}
+  ],
+  "acceptsReservations": "True",
+  "hasMenu": "#menu"
+}
+</script>
+<style>
+:root{
+  --paper:#F5EDE0; --paper2:#EFE4D2; --ink:#1D1A16; --muted:#6B6257;
+  --red:#B3261E; --red-d:#7E1A14; --jade:#1F5B4C; --gold:#C79A3F; --line:#D9CBB4;
+  --serif:"DM Serif Display", Georgia, serif;
+  --zh:"Noto Serif SC","Noto Serif CJK SC","Noto Serif CJK TC",serif;
+  --sans:Inter, system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body.zh{font-family:var(--zh),var(--sans)}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+/* paper texture */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:radial-gradient(rgba(120,90,50,.08) 1px,transparent 1px);background-size:4px 4px}
+main,header,footer,nav{position:relative;z-index:1}
+
+/* top bar */
+.topbar{background:var(--ink);color:#EADFCB;font-size:13px}
+.topbar .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:40px}
+.status{display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#888}
+.dot.open{background:#3CCB7F;box-shadow:0 0 0 4px rgba(60,203,127,.2)}
+.dot.closed{background:#E0483E}
+.lang{display:flex;border:1px solid #5a5248;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#EADFCB;padding:4px 12px;font:600 12px var(--sans);cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--ink)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(245,237,224,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.seal{width:42px;height:42px;background:var(--red);color:#F8E9CF;border-radius:6px;display:grid;place-items:center;
+  font:900 15px/1 var(--zh);writing-mode:vertical-rl;letter-spacing:1px;box-shadow:inset 0 0 0 2px var(--red),inset 0 0 0 3px #F8E9CF55}
+.brand b{font:400 22px var(--serif);letter-spacing:.5px}
+.links{display:flex;gap:26px;font-weight:500;font-size:15px}
+.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-ghost{background:transparent;border:1.5px solid currentColor}
+nav .btn{padding:9px 16px;font-size:14px}
+
+/* hero */
+.hero{padding:70px 0 80px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.eyebrow{font:600 13px var(--sans);letter-spacing:3px;text-transform:uppercase;color:var(--red)}
+.hero h1{font:400 clamp(48px,7.4vw,92px)/1 var(--serif);margin:18px 0 20px;letter-spacing:-1px}
+.hero h1 em{color:var(--red);font-style:italic}
+body.zh .hero h1{font-family:var(--zh);font-weight:900;letter-spacing:2px}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 34px}
+.proof{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.proof strong{display:block;font:400 30px var(--serif);color:var(--ink)}
+.stars{color:var(--gold);letter-spacing:2px}
+/* signboard */
+.sign{justify-self:center;position:relative;background:var(--red);border-radius:14px;padding:34px 30px;
+  box-shadow:0 30px 60px -20px rgba(126,26,20,.55),inset 0 0 0 6px var(--red-d),inset 0 0 0 8px var(--gold);
+  display:flex;gap:18px;align-items:center}
+.sign .zh-v{writing-mode:vertical-rl;font:900 clamp(64px,8vw,104px)/1.05 var(--zh);color:#FBE7B8;letter-spacing:10px;
+  text-shadow:0 0 18px rgba(255,210,120,.55),0 0 2px #fff6}
+.sign .en-v{writing-mode:vertical-rl;transform:rotate(180deg);font:400 16px var(--serif);letter-spacing:6px;color:#F3D9A4;text-transform:uppercase}
+.sign::after{content:"Chinatown · Chicago";position:absolute;bottom:-34px;left:0;right:0;text-align:center;font:italic 14px var(--serif);color:var(--muted)}
+body.zh .sign::after{content:"芝加哥唐人街 · 老派港式粤菜";font-family:var(--zh);font-style:normal}
+
+/* marquee ticket strip */
+.strip{background:var(--jade);color:#E9E2D0;overflow:hidden;white-space:nowrap;border-block:3px double #E9E2D055}
+.strip div{display:inline-block;padding:14px 0;animation:mq 40s linear infinite;font:500 15px var(--zh)}
+.strip span{margin:0 26px}.strip i{color:var(--gold);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font:400 clamp(36px,4.6vw,56px)/1.05 var(--serif)}
+body.zh .head h2{font-family:var(--zh);font-weight:900}
+.head p{max-width:440px;color:var(--muted)}
+
+/* signature dishes */
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dish{background:#FBF6EC;border:1px solid var(--line);border-radius:16px;padding:26px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.dish:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(0,0,0,.3)}
+.dish .char{position:absolute;right:-6px;top:-18px;font:900 120px/1 var(--zh);color:var(--red);opacity:.09}
+.dish .tag{display:inline-block;font:600 11px var(--sans);letter-spacing:1.5px;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 10px;border-radius:999px}
+.dish .tag.j{background:var(--jade)}
+.dish h3{font:400 26px/1.15 var(--serif);margin:16px 0 4px}
+.dish .zhn{font:700 18px var(--zh);color:var(--red)}
+.dish blockquote{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted);font-style:italic}
+.dish blockquote cite{display:block;font-style:normal;font-weight:600;color:var(--ink);margin-top:6px;font-size:13px}
+
+/* first timer */
+.guide{background:var(--ink);color:#EFE5D3;border-radius:24px;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}
+.guide h2{font:400 44px/1.05 var(--serif)}
+body.zh .guide h2{font-family:var(--zh);font-weight:900}
+.guide p{color:#BFB3A0;margin-top:14px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:16px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding-bottom:16px;border-bottom:1px solid #ffffff14}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:400 20px var(--serif)}
+.steps b{display:block;font-size:17px;color:#fff}
+.steps small{color:#BFB3A0;font-size:14px}
+
+/* menu */
+#menu{background:var(--paper2);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px;position:sticky;top:64px;background:var(--paper2);padding:12px 0;z-index:5}
+.tabs button{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer}
+body.zh .tabs button{font-family:var(--zh)}
+.tabs button.on{background:var(--ink);color:var(--paper)}
+.menu-grid{columns:2;column-gap:56px}
+.cat{break-inside:avoid;margin-bottom:38px}
+.cat h3{font:400 28px var(--serif);display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
+.cat h3 span{font:700 18px var(--zh);color:var(--red)}
+body.zh .cat h3{font-family:var(--zh);font-weight:900}
+.item{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dotted #c9b99e}
+.item .n{font-weight:600}
+.item .n small{display:block;font:500 14px var(--zh);color:var(--muted)}
+body.zh .item .n small{font-family:var(--sans);font-size:13px}
+.item .lead{flex:1}
+.item .p{font:400 20px var(--serif);white-space:nowrap}
+.item .badge{font:700 10px var(--sans);letter-spacing:1px;color:#fff;background:var(--red);border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+.menu-note{margin-top:10px;font-size:14px;color:var(--muted);background:#fff8;border:1px dashed var(--line);border-radius:12px;padding:16px 18px}
+
+/* reviews */
+.rating-big{display:flex;align-items:center;gap:18px}
+.rating-big strong{font:400 72px/1 var(--serif)}
+.rating-big .stars{font-size:22px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#FBF6EC;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.rev p{font:400 19px/1.4 var(--serif)}
+.rev p.zhq{font:500 19px/1.5 var(--zh)}
+.rev .tr{font-size:13px;color:var(--muted);font-style:italic}
+.rev footer{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.av{width:34px;height:34px;border-radius:50%;background:var(--jade);color:#fff;display:grid;place-items:center;font-weight:700}
+.rev footer b{color:var(--ink);display:block}
+.platforms{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.platforms div{border:1px solid var(--line);border-radius:12px;padding:12px 18px;background:#fff6;font-size:14px}
+.platforms b{font:400 22px var(--serif);margin-right:6px}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.card{background:#FBF6EC;border:1px solid var(--line);border-radius:20px;padding:34px}
+.card h3{font:400 28px var(--serif);margin-bottom:16px}
+body.zh .card h3{font-family:var(--zh);font-weight:900}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--red)}
+.hours tr.off td:last-child{color:var(--muted)}
+.facts{list-style:none;display:grid;gap:14px;margin-top:20px}
+.facts li{display:flex;gap:12px}
+.facts li span{font-size:20px;width:28px}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:sepia(.25) saturate(.9)}
+
+/* party */
+.party{background:var(--red);color:#FCEBD0;border-radius:24px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:44px;position:relative;overflow:hidden}
+.party::before{content:"宴";position:absolute;right:-30px;bottom:-80px;font:900 360px/1 var(--zh);color:#fff;opacity:.06}
+.party h2{font:400 46px/1.05 var(--serif)}
+body.zh .party h2{font-family:var(--zh);font-weight:900}
+.party p{margin-top:14px;color:#F5D2B4}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+form label{font-size:13px;font-weight:600;display:grid;gap:6px}
+form input,form select,form textarea{width:100%;padding:12px 14px;border-radius:10px;border:0;font:15px var(--sans);background:#FFF7EA;color:var(--ink)}
+form .full{grid-column:1/-1}
+form button{grid-column:1/-1;background:var(--ink);color:#fff;padding:14px;border-radius:999px;font:600 16px var(--sans);border:0;cursor:pointer}
+.ok{grid-column:1/-1;background:#fff2;border-radius:10px;padding:12px;display:none}
+
+footer.site{background:var(--ink);color:#BFB3A0;padding:56px 0 110px;font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer.site b{color:#fff;font:400 24px var(--serif)}
+.demo{margin-top:30px;padding-top:20px;border-top:1px solid #ffffff1a;font-size:12px;color:#8d8275;width:100%}
+
+/* mobile action bar */
+.mbar{display:none}
+@media (max-width:900px){
+  .links{display:none}
+  .hero .wrap,.guide,.visit,.party{grid-template-columns:1fr}
+  .sign{order:-1;padding:18px 18px;margin-bottom:40px}
+  .sign .zh-v{font-size:60px}
+  .hero{padding:40px 0 60px}
+  .proof{gap:20px;flex-wrap:nowrap}
+  .proof strong{font-size:24px}
+  .proof span{font-size:12px}
+  .dishes,.reviews{grid-template-columns:1fr}
+  .menu-grid{columns:1}
+  .guide,.party{padding:34px 24px}
+  section{padding:70px 0}
+  form{grid-template-columns:1fr}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--ink);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{text-align:center;color:#fff;text-decoration:none;font:600 13px var(--sans);padding:10px 4px;border-radius:12px;background:#ffffff12}
+  .mbar a:first-child{background:var(--red)}
+  .topbar .hide-m{display:none}
+}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div class="status"><span class="dot" id="dot"></span><span id="statusText">…</span></div>
+  <span class="hide-m" data-i="topaddr">225 W 26th St · Chicago Chinatown · Free parking</span>
+  <div class="lang"><button class="on" data-lang="en">EN</button><button data-lang="zh">中文</button></div>
+</div></div>
+
+<nav><div class="wrap">
+  <a href="#top" class="brand"><span class="seal">口福</span><b>Grand Palace</b></a>
+  <div class="links">
+    <a href="#dishes" data-i="n1">Signatures</a><a href="#menu" data-i="n2">Menu</a><a href="#reviews" data-i="n3">Reviews</a><a href="#visit" data-i="n4">Visit</a><a href="#party" data-i="n5">Parties</a>
+  </div>
+  <a class="btn btn-red" href="tel:+13122253888">📞 <span data-i="call">Call to order</span></a>
+</div></nav>
+
+<main id="top">
+<header class="hero"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow" data-i="eyebrow">Family-run · Cantonese · Hong Kong style</div>
+    <h1 data-i="h1" data-html>Old-school Cantonese,<br>cooked like <em>home.</em></h1>
+    <p class="lead" data-i="lead">Five-spice duck, silky steamed egg and whole steamed fish — the way grandma makes it. No gimmicks, just honest Hong Kong home cooking in the heart of Chicago Chinatown.</p>
+    <div class="cta">
+      <a class="btn btn-red" href="#menu" data-i="ctaMenu">See the menu</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Grand+Palace,+225+W+26th+St,+Chicago,+IL+60616" target="_blank" rel="noopener" data-i="ctaDir">Get directions</a>
+    </div>
+    <div class="proof">
+      <div><strong>4.5 <span class="stars">★</span></strong><span data-i="p1">~445 Google reviews</span></div>
+      <div><strong>94</strong><span data-i="p2">City inspection score · May 2026</span></div>
+      <div><strong>P</strong><span data-i="p3">Free parking lot</span></div>
+    </div>
+  </div>
+  <div class="sign reveal" aria-label="Grand Palace 口福阁">
+    <span class="en-v">Grand Palace</span>
+    <span class="zh-v">口福阁</span>
+  </div>
+</div></header>
+
+<div class="strip" aria-hidden="true"><div id="strip"></div></div>
+
+<section id="dishes"><div class="wrap">
+  <div class="head reveal">
+    <h2 data-i="dTitle">What regulars order</h2>
+    <p data-i="dSub">The dishes our guests keep coming back for — in their own words, from real Google & Yelp reviews.</p>
+  </div>
+  <div class="dishes" id="dishGrid"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="guide reveal">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)" data-i="gEye">First time here?</div>
+      <h2 data-i="gTitle">How to eat at Grand Palace</h2>
+      <p data-i="gSub">Cantonese dinners are shared. Order a few plates for the table, plus rice, and everyone digs in.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <div class="head reveal">
+    <h2 data-i="mTitle">The Menu</h2>
+    <p data-i="mSub">Finally, our menu in English and Chinese. Dishes are served family-style.</p>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div class="menu-grid" id="menuGrid"></div>
+  <p class="menu-note" data-i="mNote">Prices and availability can change — please call (312) 225-3888 to confirm. Ask about our weekday lunch special and today's seafood. Paying cash? Ask about our cash discount.</p>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="head reveal">
+    <div>
+      <h2 data-i="rTitle">Loved like family</h2>
+      <div class="rating-big" style="margin-top:18px"><strong>4.5</strong><div><div class="stars">★★★★★</div><span style="color:var(--muted);font-size:14px" data-i="rCount">from ~445 reviews on Google</span></div></div>
+    </div>
+    <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Palace+225+W+26th+St+Chicago" data-i="rLeave">Read & leave a review on Google</a>
+  </div>
+  <div class="reviews" id="revGrid"></div>
+  <div class="platforms">
+    <div><b>4.5</b>Google · ~445</div>
+    <div><b>4.3</b>Yelp · ~121</div>
+    <div><b>5.0</b>Tripadvisor · 4</div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><h2 data-i="vTitle">Come hungry</h2><p data-i="vSub">A short walk from the heart of Chinatown, with free parking right out front.</p></div>
+  <div class="visit">
+    <div class="card reveal">
+      <h3 data-i="hTitle">Hours</h3>
+      <table class="hours" id="hours"></table>
+      <ul class="facts">
+        <li><span>📍</span><div><b>225 W 26th St, Chicago, IL 60616</b><br><span style="color:var(--muted)" data-i="area">Chinatown / Armour Square</span></div></li>
+        <li><span>📞</span><a href="tel:+13122253888"><b>(312) 225-3888</b></a></li>
+        <li><span>🅿️</span><div data-i="fPark">Free parking lot + street parking</div></li>
+        <li><span>💳</span><div data-i="fPay">Cards & tap-to-pay accepted · discount when you pay cash</div></li>
+        <li><span>🥡</span><div data-i="fServ">Dine-in · Takeout · Catering · Kid-friendly, high chairs</div></li>
+      </ul>
+    </div>
+    <div class="map reveal"><iframe loading="lazy" title="Map to Grand Palace" src="https://www.google.com/maps?q=Grand+Palace,+225+W+26th+St,+Chicago,+IL+60616&output=embed"></iframe></div>
+  </div>
+</div></section>
+
+<section id="party" style="padding-top:0"><div class="wrap">
+  <div class="party reveal">
+    <div>
+      <div class="eyebrow" style="color:#FFD99A" data-i="pEye">Birthdays · Family dinners · Catering</div>
+      <h2 data-i="pTitle">Feeding a big table?</h2>
+      <p data-i="pSub">Tell us the date and how many guests — we'll suggest a family-style menu and call you back to confirm. Catering trays available.</p>
+    </div>
+    <form id="partyForm">
+      <label><span data-i="fName">Name</span><input required></label>
+      <label><span data-i="fPhone">Phone</span><input required type="tel"></label>
+      <label><span data-i="fDate">Date</span><input required type="date"></label>
+      <label><span data-i="fGuests">Guests</span><select><option>6–10</option><option>11–20</option><option>21–40</option><option>40+</option></select></label>
+      <label class="full"><span data-i="fType">Type</span><select id="ptype"></select></label>
+      <label class="full"><span data-i="fNotes">Notes (dishes you love, budget, allergies)</span><textarea rows="3"></textarea></label>
+      <button type="submit" data-i="fSend">Send request</button>
+      <div class="ok" id="ok" data-i="fOk">Thank you! (Demo preview — on the live site this request goes straight to the restaurant's phone.)</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div><b>Grand Palace · 口福阁</b><p style="margin-top:8px" data-i="ftag">Old-school Cantonese home cooking in Chicago Chinatown.</p></div>
+  <div>225 W 26th St, Chicago, IL 60616<br><a href="tel:+13122253888">(312) 225-3888</a></div>
+  <div class="demo" data-i="demo">Website concept prepared for Grand Palace by Mohid Arbaz — demo preview, not yet the official site. Reviews are quoted from public Google reviews. Menu and prices to be confirmed with the restaurant before launch.</div>
+</div></footer>
+
+<div class="mbar">
+  <a href="tel:+13122253888" data-i="mb1">📞 Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Grand+Palace,+225+W+26th+St,+Chicago,+IL+60616" target="_blank" rel="noopener" data-i="mb2">📍 Directions</a>
+  <a href="#menu" data-i="mb3">📖 Menu</a>
+</div>
+
+<script>
+const T={
+en:{topaddr:"225 W 26th St · Chicago Chinatown · Free parking",n1:"Signatures",n2:"Menu",n3:"Reviews",n4:"Visit",n5:"Parties",call:"Call to order",
+eyebrow:"Family-run · Cantonese · Hong Kong style",h1:"Old-school Cantonese,<br>cooked like <em>home.</em>",
+lead:"Five-spice duck, silky steamed egg and whole steamed fish — the way grandma makes it. No gimmicks, just honest Hong Kong home cooking in the heart of Chicago Chinatown.",
+ctaMenu:"See the menu",ctaDir:"Get directions",p1:"~445 Google reviews",p2:"City inspection score · May 2026",p3:"Free parking lot",
+dTitle:"What regulars order",dSub:"The dishes our guests keep coming back for — in their own words, from real Google & Yelp reviews.",
+gEye:"First time here?",gTitle:"How to eat at Grand Palace",gSub:"Cantonese dinners are shared. Order a few plates for the table, plus rice, and everyone digs in.",
+mTitle:"The Menu",mSub:"Finally, our menu in English and Chinese. Dishes are served family-style.",
+mNote:"Prices and availability can change — please call (312) 225-3888 to confirm. Ask about our weekday lunch special and today's seafood. Paying cash? Ask about our cash discount.",
+rTitle:"Loved like family",rCount:"from ~445 reviews on Google",rLeave:"Read & leave a review on Google",
+vTitle:"Come hungry",vSub:"A short walk from the heart of Chinatown, with free parking right out front.",hTitle:"Hours",area:"Chinatown / Armour Square",
+fPark:"Free parking lot + street parking",fPay:"Cards & tap-to-pay accepted · discount when you pay cash",fServ:"Dine-in · Takeout · Catering · Kid-friendly, high chairs",
+pEye:"Birthdays · Family dinners · Catering",pTitle:"Feeding a big table?",pSub:"Tell us the date and how many guests — we'll suggest a family-style menu and call you back to confirm. Catering trays available.",
+fName:"Name",fPhone:"Phone",fDate:"Date",fGuests:"Guests",fType:"Type",fNotes:"Notes (dishes you love, budget, allergies)",fSend:"Send request",
+fOk:"Thank you! (Demo preview — on the live site this request goes straight to the restaurant's phone.)",
+ftag:"Old-school Cantonese home cooking in Chicago Chinatown.",
+demo:"Website concept prepared for Grand Palace by Mohid Arbaz — demo preview, not yet the official site. Reviews are quoted from public Google reviews. Menu and prices to be confirmed with the restaurant before launch.",
+mb1:"📞 Call",mb2:"📍 Directions",mb3:"📖 Menu",
+open:"Open now · closes ",closed:"Closed now · opens ",closedToday:"Closed today (Wednesday)",
+days:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],closedW:"Closed",
+ptypes:["Family dinner","Birthday","Banquet / celebration","Catering / takeout trays","Office lunch"],all:"All"},
+zh:{topaddr:"225 W 26th St · 芝加哥唐人街 · 免费停车",n1:"招牌菜",n2:"菜单",n3:"食客评价",n4:"位置",n5:"宴会",call:"电话订餐",
+eyebrow:"家庭经营 · 粤菜 · 港式风味",h1:"老派粤菜，<br><em>家的味道。</em>",
+lead:"五味鸭、滑嫩蒸水蛋、清蒸鲜鱼——像家里阿嫲煮的一样。没有花巧，只有地道港式家常菜，就在芝加哥唐人街。",
+ctaMenu:"查看菜单",ctaDir:"导航前往",p1:"约 445 条 Google 评价",p2:"市卫生检查 94 分 · 2026年5月",p3:"免费停车场",
+dTitle:"熟客必点",dSub:"食客一再回头的招牌菜——以下均摘自 Google 及 Yelp 真实评价。",
+gEye:"第一次来？",gTitle:"口福阁点菜指南",gSub:"粤菜讲究一家人分享。点几道菜加白饭，大家一起起筷。",
+mTitle:"菜单",mSub:"中英双语菜单，方便每一位客人点菜。所有菜式均为家庭式分享。",
+mNote:"价格及供应或有变动，请致电 (312) 225-3888 查询。欢迎询问平日午市特价及今日海鲜。现金付款另有优惠。",
+rTitle:"像家人一样被喜爱",rCount:"Google 约 445 条评价",rLeave:"在 Google 查看或留下评价",
+vTitle:"欢迎光临",vSub:"位于唐人街，门前设有免费停车场。",hTitle:"营业时间",area:"唐人街 / Armour Square",
+fPark:"免费停车场 + 路边停车",fPay:"接受信用卡及手机支付 · 现金付款有折扣",fServ:"堂食 · 外卖自取 · 承接到会 · 适合家庭，设有儿童椅",
+pEye:"生日 · 家庭聚餐 · 到会",pTitle:"大台聚餐？",pSub:"告诉我们日期和人数，我们会为您推荐合适的家庭套餐，并回电确认。亦提供到会外卖。",
+fName:"姓名",fPhone:"电话",fDate:"日期",fGuests:"人数",fType:"类型",fNotes:"备注（喜欢的菜式、预算、过敏）",fSend:"提交预订",
+fOk:"谢谢！（演示版——正式网站上，此请求会直接发送到餐厅手机。）",
+ftag:"芝加哥唐人街老派粤式家常菜。",
+demo:"此网站为 Mohid Arbaz 为口福阁制作的概念演示版，尚非官方网站。评价摘自 Google 公开评价。菜单及价格上线前将与餐厅确认。",
+mb1:"📞 致电",mb2:"📍 导航",mb3:"📖 菜单",
+open:"营业中 · 关门时间 ",closed:"休息中 · 开门时间 ",closedToday:"今日休息（星期三）",
+days:["星期日","星期一","星期二","星期三","星期四","星期五","星期六"],closedW:"休息",
+ptypes:["家庭聚餐","生日宴","喜庆宴会","到会 / 外卖大盘","公司午餐"],all:"全部"}};
+
+const DISHES=[
+ {ch:"鸭",en:"Five-Spice Duck",zh:"五味鸭",tag:"#1 Signature",tz:"头号招牌",q:"The duck was really good, service was good and atmosphere was like having a dinner at home.",who:"Jie · Google · Dec 2024"},
+ {ch:"蛋",en:"Steamed Egg with Minced Pork",zh:"肉饼蒸蛋",tag:"Most loved",tz:"最受欢迎",q:"It's difficult to achieve a perfect egg custard but Grand Palace nails it every time, with silky and smooth texture.",who:"Yelp reviewer"},
+ {ch:"鱼",en:"Cantonese Steamed Fish",zh:"清蒸鲜鱼",tag:"Fresh daily",tz:"新鲜海鲜",q:"The fish was incredibly fresh and tender, with a soy sauce base and a hint of ginger.",who:"Pj · Google · Sep 2024",j:1},
+ {ch:"蟹",en:"Salt & Pepper Soft-Shell Crab",zh:"椒盐软壳蟹",tag:"Crispy",tz:"香脆",q:"推荐鱼香茄子，椒盐软壳蟹，很好吃",tr:"“Recommend the fish-fragrant eggplant and salt & pepper soft-shell crab — very tasty.”",who:"Hongling Shen · Google · Dec 2025",j:1},
+ {ch:"腩",en:"Pork Belly with Peppers",zh:"尖椒五花腩",tag:"Regulars' pick",tz:"熟客之选",q:"Pork Belly with Peppers — my favorite dish at Grand Palace.",who:"Yelp reviewer"},
+ {ch:"菜",en:"Sweet Potato Leaves & Pea Shoots",zh:"番薯叶 · 蒜蓉豆苗",tag:"Greens",tz:"时蔬",q:"Duck and the sweet potato leaves are amazing.",who:"Google reviewer",j:1}];
+
+const STEPS={en:[
+ ["Start with the duck","Our five-spice duck (五味鸭) is the dish people cross the city for. Get a half for the table."],
+ ["Add the steamed egg","Silky steamed egg with minced pork — simple, comforting, a Cantonese classic."],
+ ["Pick a seafood","Steamed fish, salt & pepper soft-shell crab or salted-egg shrimp. Ask what's fresh today."],
+ ["Don't skip the greens","Garlic pea shoots or sweet potato leaves balance the table."],
+ ["Weekdays at lunch?","Ask about the weekday lunch special — great value."]],
+zh:[
+ ["先点五味鸭","本店招牌五味鸭，不少客人专程而来。半只刚好一桌分享。"],
+ ["再来蒸水蛋","肉饼蒸蛋，滑嫩香浓，经典粤式家常味道。"],
+ ["选一道海鲜","清蒸鱼、椒盐软壳蟹或咸蛋黄虾。请问今日有什么新鲜海鲜。"],
+ ["必点时蔬","蒜蓉豆苗或番薯叶，清爽解腻。"],
+ ["平日午餐？","欢迎询问平日午市特价，经济实惠。"]]};
+
+const MENU=[
+ {en:"House Specials",zh:"招牌推介",items:[
+  ["1/2 Five-Flavor Duck","半只五味鸭","$29.00",1],["Medicinal Cooked Duck","药材鸭","$21.00"],["Bamboo Braised Ox Tail","炆牛尾","$32.00"],["Special Set Meal","特价套餐","$37.80"]]},
+ {en:"Beef",zh:"牛肉",items:[
+  ["Beef Short Rib with Black Pepper Sauce","黑椒牛仔骨","$28.00",1],["Beef Short Rib with Satay Sauce","沙爹牛仔骨","$28.00"],["Beef Short Rib with Fried Onion","洋葱牛仔骨","$28.00"],["Beef Short Rib with Soy Sauce","豉油牛仔骨","$28.00"],["Ox Tail with Bean Curd Stick","腐竹牛尾","$28.00"],["Black Pepper Beef","黑椒牛肉","$17.00"]]},
+ {en:"Seafood",zh:"海鲜",items:[
+  ["Black Bean Sauce Redfish","豉汁红鱼","$26.00"],["Salt & Pepper Shrimp","椒盐虾","$18.50"]]},
+ {en:"Pork",zh:"猪肉",items:[
+  ["Pork Belly with Vegetables","时菜五花腩","$18.50"],["Pork Chop Stir-Fried in Sauce","酱汁猪扒","$18.50"],["Shredded Pork with Seasonal Vegetables","时菜肉丝","$18.50"]]},
+ {en:"Poultry",zh:"鸡鸭",items:[
+  ["Salt & Pepper Chicken Wings","椒盐鸡翼","$18.50"]]},
+ {en:"Egg",zh:"蛋类",items:[
+  ["Steamed Egg with Minced Pork","肉饼蒸蛋","$18.50",1],["Scrambled Eggs with Beef","滑蛋牛肉","$18.50"]]},
+ {en:"Japanese Tofu",zh:"日本豆腐",items:[
+  ["Japanese Tofu with Mixed Mushrooms","什菌日本豆腐","$20.50"],["Japanese Tofu with Salted Duck Yolk","咸蛋黄日本豆腐","$20.50"],["Japanese Tofu with Bean Curd Stick","腐竹日本豆腐","$20.50"]]},
+ {en:"Vegetables",zh:"时蔬",items:[
+  ["A-Choy Stir-Fried with Garlic","蒜蓉油麦菜","$18.50"],["Eggplant in Szechuan Sauce","鱼香茄子","$18.50"],["A-Choy with Fermented Black Bean Dace","豆豉鲮鱼油麦菜","$21.00"]]},
+ {en:"Rice & Noodles",zh:"粉面饭",items:[
+  ["Yang Chow Fried Rice","扬州炒饭","$9.00"],["Olive Leaf & Minced Pork Fried Rice","榄菜肉碎炒饭","$9.00"],["Salted Fish & Minced Pork Fried Rice","咸鱼肉碎炒饭","$9.00"],["Beef Fried Rice","牛肉炒饭","$9.00"]]},
+ {en:"Sweets & Drinks",zh:"甜品饮品",items:[
+  ["Sesame Balls (6 pcs)","煎堆 (6个)","$3.00"],["Green Bean Sweet Soup","绿豆沙","$1.99"],["Herbal Tea","凉茶","$1.99"],["Lemon Tea","柠檬茶","$3.00"]]}];
+
+const REVS=[
+ {q:"This is an authentic Chinese restaurant that truly feels like home when you walk in.",n:"Nicole Jean",d:"Jan 2025"},
+ {q:"Old school place. Great food. Ladies are friendly to people who don't speak the language which is nice.",n:"John LaCognata",d:"Aug 2025"},
+ {q:"新鲜海鲜真的很好吃。",tr:"“The fresh seafood is really delicious.”",n:"Cho",d:"Oct 2025"},
+ {q:"The food is so authentic! Reminded me of restaurants in China :)",n:"Angela Wu",d:"Apr 2025"},
+ {q:"Great steamed fish and veggies and fried rice! Will come back",n:"Nancy S",d:"Dec 2024"},
+ {q:"Enjoyed this old school Hong Kong style restaurant",n:"Kevin Tan",d:"Jun 2025"}];
+
+// hours: [open,close] in minutes, null = closed. index = getDay()
+const HRS=[[660,1260],[660,1260],[660,1260],null,[660,1260],[660,1320],[660,1320]];
+let lang="en";
+const fmt=m=>{let h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap};
+function chicagoNow(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),m:+g("hour")*60+ +g("minute")}}
+function updateStatus(){const t=T[lang],n=chicagoNow(),h=HRS[n.d],dot=document.getElementById("dot"),st=document.getElementById("statusText");
+ if(h&&n.m>=h[0]&&n.m<h[1]){dot.className="dot open";st.textContent=t.open+fmt(h[1])}
+ else{dot.className="dot closed";let k=n.d;if(h&&n.m<h[0]){st.textContent=t.closed+fmt(h[0])}
+  else{do{k=(k+1)%7}while(!HRS[k]);st.textContent=t.closed+t.days[k]+" "+fmt(HRS[k][0])}}
+ return n}
+function render(){
+ const t=T[lang];document.body.classList.toggle("zh",lang==="zh");document.documentElement.lang=lang==="zh"?"zh-Hans":"en";
+ document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i];if(v==null)return;el.innerHTML=v});
+ const n=updateStatus();
+ // hours table
+ const order=[1,2,3,4,5,6,0];document.getElementById("hours").innerHTML=order.map(d=>`<tr class="${d===n.d?"today":""} ${HRS[d]?"":"off"}"><td>${t.days[d]}</td><td>${HRS[d]?fmt(HRS[d][0])+" – "+fmt(HRS[d][1]):t.closedW}</td></tr>`).join("");
+ // strip
+ const s=lang==="zh"?["五味鸭","清蒸鲜鱼","肉饼蒸蛋","椒盐软壳蟹","尖椒五花腩","咸蛋黄虾","蒜蓉豆苗","黑椒牛仔骨"]:["Five-Spice Duck 五味鸭","Steamed Fish 清蒸鱼","Steamed Egg 蒸水蛋","S&P Soft-Shell Crab 椒盐软壳蟹","Pork Belly 五花腩","Salted Egg Shrimp 咸蛋黄虾","Pea Shoots 豆苗","Black Pepper Short Rib 黑椒牛仔骨"];
+ const one=s.map(x=>`<span>${x}</span><i>✦</i>`).join("");document.getElementById("strip").innerHTML=one+one;
+ // dishes
+ document.getElementById("dishGrid").innerHTML=DISHES.map(d=>`<article class="dish reveal in"><div class="char">${d.ch}</div><span class="tag ${d.j?"j":""}">${lang==="zh"?d.tz:d.tag}</span><h3>${lang==="zh"?d.zh:d.en}</h3><div class="zhn">${lang==="zh"?d.en:d.zh}</div><blockquote>${d.tr&&lang==="en"?d.tr:"“"+d.q.replace(/^“|”$/g,"")+"”"}<cite>— ${d.who}</cite></blockquote></article>`).join("");
+ document.getElementById("steps").innerHTML=STEPS[lang].map(s=>`<li><div><b>${s[0]}</b><small>${s[1]}</small></div></li>`).join("");
+ // menu
+ document.getElementById("tabs").innerHTML=`<button class="on" data-c="all">${t.all}</button>`+MENU.map((c,i)=>`<button data-c="${i}">${lang==="zh"?c.zh:c.en}</button>`).join("");
+ drawMenu("all");
+ document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");drawMenu(b.dataset.c)});
+ // reviews
+ document.getElementById("revGrid").innerHTML=REVS.map(r=>`<article class="rev"><div class="stars">★★★★★</div><p class="${/[\u4e00-\u9fff]/.test(r.q)?"zhq":""}">“${r.q}”</p>${r.tr?`<div class="tr">${r.tr}</div>`:""}<footer><span class="av">${r.n[0]}</span><div><b>${r.n}</b>Google · ${r.d}</div></footer></article>`).join("");
+ document.getElementById("ptype").innerHTML=t.ptypes.map(x=>`<option>${x}</option>`).join("");
+}
+function drawMenu(c){
+ const cats=c==="all"?MENU:[MENU[+c]];
+ document.getElementById("menuGrid").innerHTML=cats.map(cat=>`<div class="cat"><h3>${lang==="zh"?cat.zh:cat.en}<span>${lang==="zh"?cat.en:cat.zh}</span></h3>${cat.items.map(i=>`<div class="item"><div class="n">${lang==="zh"?i[1]:i[0]}${i[3]?`<span class="badge">${lang==="zh"?"招牌":"POPULAR"}</span>`:""}<small>${lang==="zh"?i[0]:i[1]}</small></div><div class="lead"></div><div class="p">${i[2]}</div></div>`).join("")}</div>`).join("");
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x===b));render()});
+document.getElementById("partyForm").onsubmit=e=>{e.preventDefault();document.getElementById("ok").style.display="block"};
+if(/lang=zh/.test(location.search)){lang="zh";document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x.dataset.lang==="zh"))}
+render();setInterval(()=>{if(!document.hidden)updateStatus()},60000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
